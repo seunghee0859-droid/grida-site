@@ -1,0 +1,39 @@
+# 그리다 네일앤뷰티 — https://seunghee0859-droid.github.io/grida-site/
+# 모든 검색·AI 검색 크롤러의 수집을 허용합니다.
+
+User-agent: *
+Allow: /
+
+# 주요 검색 엔진
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# AI 검색 / 생성형 검색 크롤러
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://seunghee0859-droid.github.io/grida-site/sitemap.xml

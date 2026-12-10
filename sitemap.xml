@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 그리다 네일앤뷰티 — https://seunghee0859-droid.github.io/grida-site/ -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://seunghee0859-droid.github.io/grida-site/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://seunghee0859-droid.github.io/grida-site/images/shop-interior.jpg</image:loc>
+      <image:title>그리다 네일앤뷰티 매장 내부</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seunghee0859-droid.github.io/grida-site/images/lash-1.jpg</image:loc>
+      <image:title>속눈썹 시술 사례</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seunghee0859-droid.github.io/grida-site/images/lash-2.jpg</image:loc>
+      <image:title>속눈썹 컬 사례</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seunghee0859-droid.github.io/grida-site/images/lash-3.jpg</image:loc>
+      <image:title>눈썹·속눈썹 시술 사례</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seunghee0859-droid.github.io/grida-site/images/lash-4.jpg</image:loc>
+      <image:title>속눈썹 라인 사례</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seunghee0859-droid.github.io/grida-site/images/lash-5.jpg</image:loc>
+      <image:title>측면 속눈썹 컬 사례</image:title>
+    </image:image>
+  </url>
+</urlset>
